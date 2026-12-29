@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 email boilerplate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+</head>
+
+    <style>
+        body{
+            margin: 0;
+            font-family: "Roboto", Arial, sans-serif;
+            background-color: #D8DBDB;
+            font-size: 18px;
+            color: #565859;
+            padding: 20px;
+        }
+
+        .wrapper{
+            margin: 0 auto;
+            max-width: 700px; 
+            background-color: #F6FAFF;
+            border-top: 10px solid #37A28F;
+            border-radius: 5px 5px 10px 10px;
+            box-shadow: 0 0 10px #616e79;
+            overflow: auto;
+        }
+
+        .logo {
+           text-align: center;
+           padding: 1% 0;
+        
+        }
+        .logo img{
+            max-width: 250px;
+        }
+
+        img{
+            max-width: 100%;
+        }
+
+        .three-columns{
+            max-width: 29.3%;
+        }
+        
+        .three-columns img{
+            width: 135px;
+        }
+
+        .three-columns{
+            margin: 60px 0 60px;
+            padding: 2%;
+            text-align: center;
+            float: left;
+        }
+
+        h2{
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        p{
+            line-height: 28px;
+            font-weight: 400;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn{
+            background-color: #37A28F;
+            padding: 10px 15px;
+            border-radius: 5px;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+            color: #F6FAFF;
+            font-weight: 700;
+            font-size: 20px;
+            transition: 0.4s;
+            
+        }
+
+        .btn:hover{
+            background-color: #4AB8A5;
+        }
+
+        hr.orange{
+            border: 1px solid #FE6B58;
+            max-width: 96%;
+            margin: 30px auto;
+            
+            
+        }
+        
+        .two-columns{
+            padding: 2%;
+            max-width: 46%;
+            float: left;
+            margin: 30px 0;
+            margin-bottom: 60px;
+            
+        }
+
+        .two-columns h2{
+            margin: 0;
+        }
+
+        .another{
+            margin-bottom: 0;
+        }
+       
+       ul{
+            list-style-type: none;
+            text-align: center;
+            margin: 30px auto;
+            padding: 0;
+            
+       }
+
+       ul li{
+        display: inline;
+       }
+
+       li img{
+            max-width: 40px;
+       }
+      
+
+       .contact a{
+            text-decoration: none;
+            color: #37A28F;
+           
+       }
+
+       .contact{
+            color: #37A28F;
+             text-align: center;
+             font-weight: 500;
+             font-size: 18px;
+             line-height: 30px;
+             margin: 30px 0 50px;
+             transition: 0.5s;
+       }
+
+       .contact a:hover{
+           color: #FE6B58;;
+       }
+    </style>
+<body>
+        <div class="wrapper">
+           
+
+            <div class="logo">
+                <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/a4557e2f-5b15-4f27-fe98-a6afe9049dff.png" alt="logo">
+            </div>
+
+            <div class="banner">
+                <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/483509a6-473e-3eb9-51d6-08f0f4da8b44.png" alt="banner image">
+            </div>
+
+            <div class="three-columns">
+
+                <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/50164d13-9cac-8682-ceb8-301a69a3c484.png" alt="Mouse">
+                <h2>
+                    Email development
+                </h2>
+
+                <p>
+                    There are many different email clients to consider when developing your email template.
+                </p>
+
+                <div class="button">
+                <a href="http://example.com" target="_blank" class="btn">Learn more</a>
+
+                </div>
+            </div>
+
+            <div class="three-columns">
+                <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/6bd5d52d-a73d-1dea-9d01-f7c853e49b7a.png" alt="Mobile">
+                <h2>
+                    Mobile <br> Friendly
+                </h2>
+                <p>
+                    Most emails are opened on mobile devices today, so make sure your design is mobile friendly.
+                </p>
+                <div class="button">
+                <a href="http://example.com" target="_blank" class="btn">HTML Email</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="three-columns">
+                <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/8d7ac385-5ff0-23ff-f231-818f7f600693.png" alt="Computer">
+                <h2>Desktop Clients</h2>
+                <p>For dekstop email clients like outlook, we'll need to pay special attention once we use tables.</p>
+
+                <div class="button">
+                <a href="http://example.com" target="_blank" class="btn" >Development</a>
+
+                </div>
+            </div>
+
+            <hr class="orange" >
+
+            <div class="two-columns another">
+
+                <a href="http://example.com" target="_blank" title="Pie chart">
+                    <img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/bf5b586d-40b7-ad79-e633-408afb06d09d.png" alt="Pie-chart">
+                </a>
+
+            </div>
+
+
+            <div class="two-columns">
+                <h2>Latest Email Design</h2>
+                <p>There are alot of email clients to consider when choosing a design width but 600px is the most common.</p>
+
+                <div class="button">
+                <a href="http://example.com" target="_blank" class="btn" >Email Design Course</a>
+
+                </div>
+            </div>
+
+            <hr class="orange" >
+
+            <ul  class="social">
+                <li><img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/1a6782e3-f142-ec52-d4ec-1c0157862bb9.png" alt="Facebook"></li>
+                <li><img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/2f293c33-95ab-8d60-5d77-ee4f6ae71819.png" alt="Twitter"></li>
+                <li><img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/c1e036b3-1fcf-2cd8-1555-1923527d3283.png" alt="Youtube"></li>
+                <li><img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/9ce0f040-d943-f8e4-402a-5f4701e6a272.png" alt="Instagram"></li>
+                <li><img src="https://mcusercontent.com/474f5b70c3b324277323d4c42/images/5ff910f1-fd56-beac-9a15-46aadfb5d544.png" alt="Linkedin"></li>
+            </ul>
+
+
+            <div class="contact">
+                <a href="http://example.com" target="_blank">www.myportfolio.com</a>
+                <br>
+
+                <a href="tel:+18005555555" target="_blank">1-800-555-5555</a>
+                <br>
+
+                <a href="mailto:name@myportfolio.com" target="_blank">name@myportfolio.com</a>
+                <br>
+
+                
+                2 Town Road - City - State 99999
+                <br>
+
+                <a href="http://example.com" target="_blank">Unsubscribe</a> | <a href="http://example.com" target="_blank">Preferences</a>
+            </div>
+
+        </div>   <!-- end of wrapper  -->
+        
+</body>
+</html>
+
+
+
+
+<!--Images are now on MailChimp instead of IMGBB:
+Logo:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/a4557e2f-5b15-4f27-fe98-a6afe9049dff.png
+Banner:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/483509a6-473e-3eb9-51d6-08f0f4da8b44.png
+
+Mouse:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/50164d13-9cac-8682-ceb8-301a69a3c484.png
+Phone:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/6bd5d52d-a73d-1dea-9d01-f7c853e49b7a.png
+Computer:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/8d7ac385-5ff0-23ff-f231-818f7f600693.png
+Pie Chart:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/bf5b586d-40b7-ad79-e633-408afb06d09d.png
+
+Facebook:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/1a6782e3-f142-ec52-d4ec-1c0157862bb9.png
+Twitter X:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/2f293c33-95ab-8d60-5d77-ee4f6ae71819.png
+YouTube:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/c1e036b3-1fcf-2cd8-1555-1923527d3283.png
+Instagram:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/9ce0f040-d943-f8e4-402a-5f4701e6a272.png
+Linkedin:
+https://mcusercontent.com/474f5b70c3b324277323d4c42/images/5ff910f1-fd56-beac-9a15-46aadfb5d544.png
+-->
